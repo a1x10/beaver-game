@@ -1,0 +1,8 @@
+android/build/
+android/res/
+android/assets/www/index.html
+android/assets/www/tex/
+android/*.apk
+android/*.jks
+android/*.password.txt
+android/icon-192.png
