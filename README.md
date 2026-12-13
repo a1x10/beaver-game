@@ -10,6 +10,8 @@
 
 **[⬇ Скачать Beaver.apk (Android 7+)](https://github.com/a1x10/beaver-game/releases/latest/download/Beaver.apk)**
 
+🌐 Сайт игры: **https://a1x10.github.io/beaver-game/** · 🎮 [Играть в браузере](https://a1x10.github.io/beaver-game/game/)
+
 Все версии — на странице [Releases](https://github.com/a1x10/beaver-game/releases).
 
 ### Как установить

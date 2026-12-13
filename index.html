@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Бобёр: Лесная стройка — скачать игру</title>
+<meta name="description" content="Бобёр: Лесная стройка — бесплатная 3D-игра про бобра для Android. Скачай APK или играй в браузере.">
+<meta property="og:title" content="Бобёр: Лесная стройка">
+<meta property="og:description" content="3D-игра про бобра для Android. Скачай APK или играй в браузере.">
+<meta property="og:image" content="https://a1x10.github.io/beaver-game/docs/play.jpg">
+<link rel="icon" href="docs/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0d1a10;--bg2:#13261a;--card:#1a3122;--ink:#eef5e9;--mut:#a9c3a6;--acc:#ff9a1f;--acc2:#ffc266;--line:#2a4632}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+a{color:var(--acc2)}
+img{display:block;max-width:100%}
+.w{max-width:1240px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:5;background:rgba(13,26,16,.86);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav .w{display:flex;align-items:center;gap:14px;height:64px}
+nav img{width:40px;height:40px;border-radius:10px}
+nav b{font-size:19px;font-weight:900;margin-right:auto}
+nav a.l{color:var(--mut);text-decoration:none;font-weight:500;font-size:15px;padding:10px 6px}
+nav a.l:hover{color:var(--ink)}
+@media(max-width:640px){nav a.l{display:none}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 28px;border-radius:999px;background:linear-gradient(#ffb347,#ff8a00);color:#2a1400;font-weight:900;font-size:18px;text-decoration:none;box-shadow:0 6px 0 #b85e00,0 14px 30px rgba(255,138,0,.28);border:0;cursor:pointer;transition:transform .12s}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #b85e00}
+.btn:focus-visible,.ghost:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn.s{min-height:44px;font-size:15px;padding:0 18px;box-shadow:0 4px 0 #b85e00}
+.ghost{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:999px;border:2px solid var(--line);color:var(--ink);font-weight:700;text-decoration:none;background:var(--bg2)}
+.ghost:hover{border-color:var(--mut)}
+header{position:relative;background:radial-gradient(1200px 600px at 70% 0,#2b5a2c 0,transparent 60%),var(--bg)}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:44px;align-items:center;padding-block:56px 64px}
+.hero h1{font-size:clamp(40px,6vw,68px);line-height:1.02;margin:0 0 14px;font-weight:900;letter-spacing:-.01em}
+.hero p.lead{font-size:19px;color:var(--mut);margin:0 0 28px;max-width:34em}
+.cta{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;color:var(--mut);font-size:14px}
+.meta span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:8px;vertical-align:middle}
+.shot{position:relative;border-radius:22px;padding:10px;background:#050a06;box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 1px #2c4a33}
+.shot img{border-radius:14px;width:100%}
+.shot::after{content:"";position:absolute;right:-6px;top:38%;width:5px;height:56px;border-radius:3px;background:#2a3a2e}
+@media(max-width:900px){.hero{grid-template-columns:1fr;padding-block:32px 44px;gap:30px}}
+section{padding:72px 0}
+section.alt{background:var(--bg2)}
+h2{font-size:clamp(30px,4vw,44px);line-height:1.08;margin:0 0 12px;font-weight:900}
+.sub{color:var(--mut);margin:0 0 36px;max-width:46em}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.feat div{background:var(--card);border-radius:18px;padding:22px 22px 20px}
+.feat h3{margin:0 0 6px;font-size:19px}
+.feat p{margin:0;color:var(--mut);font-size:15.5px}
+.feat i{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:#2c4f33;margin-bottom:14px;font-style:normal}
+.feat svg{width:26px;height:26px;stroke:var(--acc2);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(max-width:900px){.feat{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.feat{grid-template-columns:1fr}}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px}
+.gal figure{flex:0 0 min(86%,720px);margin:0;scroll-snap-align:start}
+.gal img{border-radius:16px;width:100%;aspect-ratio:16/9;object-fit:cover}
+.gal figcaption{color:var(--mut);font-size:14px;margin-top:8px}
+.galnav{display:flex;gap:10px;margin-top:14px}
+.galnav button{width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.galnav button:hover{border-color:var(--mut)}
+.zoo{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.zoo div{display:flex;flex-direction:column;gap:2px;padding:16px 18px;border-radius:14px;background:var(--card)}
+.zoo b{font-size:17px}
+.zoo span{color:var(--mut);font-size:14px}
+.zoo div.bad{background:#3a2216}
+.zoo div.bad span{color:#ffb38a}
+@media(max-width:900px){.zoo{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.zoo{grid-template-columns:1fr}}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s}
+.steps div{position:relative;padding:58px 20px 20px;border-radius:18px;background:var(--card)}
+.steps div::before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:16px;width:32px;height:32px;border-radius:50%;background:var(--acc);color:#2a1400;font-weight:900;display:grid;place-items:center}
+.steps h3{margin:0 0 6px;font-size:18px}
+.steps p{margin:0;color:var(--mut);font-size:15px}
+@media(max-width:900px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.dl{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:24px;align-items:center;padding:28px;border-radius:24px;background:linear-gradient(120deg,#2b5a2c,#1a3122);box-shadow:0 0 0 1px #3a6a3e}
+.dl img{width:96px;height:96px;border-radius:22px}
+.dl h3{margin:0 0 4px;font-size:24px}
+.dl p{margin:0;color:#cfe3c6;font-size:15px}
+@media(max-width:720px){.dl{grid-template-columns:1fr;text-align:center;justify-items:center}}
+.note{margin-top:18px;color:var(--mut);font-size:14px}
+dl.req{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:10px 24px;margin:0}
+dl.req dt{color:var(--mut)}
+dl.req dd{margin:0;font-weight:500}
+footer{padding:36px 0 48px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+footer .w{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="w">
+  <img src="docs/icon.png" alt="">
+  <b>Бобёр</b>
+  <a class="l" href="#about">Об игре</a>
+  <a class="l" href="#shots">Скриншоты</a>
+  <a class="l" href="#install">Установка</a>
+  <a class="btn s" href="https://github.com/a1x10/beaver-game/releases/latest/download/Beaver.apk" target="_blank" rel="noopener">Скачать APK</a>
+</div></nav>
+
+<header><div class="w hero">
+  <div>
+    <h1>Бобёр: Лесная стройка</h1>
+    <p class="lead">Объёмная игра про бобра для Android. Грызи осины, строй плотину и хатку, плавай по реке и прячься от волков и медведя. Работает без интернета.</p>
+    <div class="cta">
+      <a class="btn" href="https://github.com/a1x10/beaver-game/releases/latest/download/Beaver.apk" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>
+        Скачать для Android
+      </a>
+      <a class="ghost" href="game/">Играть в браузере</a>
+      <a class="ghost" href="https://github.com/a1x10/beaver-game" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="meta"><span>Версия 1.0</span><span>4,3 МБ</span><span>Android 7 и новее</span><span>Бесплатно</span></div>
+  </div>
+  <div class="shot"><img src="docs/play.jpg" alt="Бобёр бежит по лесной поляне, вверху подсказка задания, внизу джойстик и кнопки"></div>
+</div></header>
+
+<section id="about"><div class="w">
+  <h2>Целый лес для одного бобра</h2>
+  <p class="sub">Большой открытый мир с рекой, холмами и смешанным лесом. Смена дня и ночи, звуки леса и живые звери вокруг.</p>
+  <div class="feat">
+    <div><i><svg viewBox="0 0 24 24"><path d="M3 18h18M5 18V9l7-5 7 5v9M9 18v-5h6v5"/></svg></i><h3>Плотина и хатка</h3><p>Грызи осины, носи брёвна в зубах и строй плотину. Вода поднимается, разливается пруд, а посреди него встаёт твой домик.</p></div>
+    <div><i><svg viewBox="0 0 24 24"><path d="M12 3l3 6 6 .9-4.5 4.3 1 6.3L12 17.6 6.5 20.5l1-6.3L3 9.9 9 9z"/></svg></i><h3>Подсказки с компасом</h3><p>Стрелка и метры показывают, куда идти и что делать дальше. Подсказку можно выключить кнопкой «?».</p></div>
+    <div><i><svg viewBox="0 0 24 24"><path d="M2 14c3-3 5-3 8 0s5 3 8 0 3-1 4-1M2 19c3-3 5-3 8 0s5 3 8 0 3-1 4-1M12 3v7"/></svg></i><h3>Река и плавание</h3><p>Бобёр ныряет и гребёт задними лапами. Вода отражает лес и небо, мех мокнет и потом высыхает.</p></div>
+    <div><i><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></i><h3>День и ночь</h3><p>Рассвет, закат, звёзды и светлячки. Ночью волки быстрее и злее.</p></div>
+    <div><i><svg viewBox="0 0 24 24"><path d="M5 21l2-7M19 21l-2-7M7 14h10l1-5H6zM9 9V5M15 9V5"/></svg></i><h3>Объёмный мех</h3><p>Бобёр и звери покрыты слоями шерсти, у земли, камней и коры фотографические текстуры.</p></div>
+    <div><i><svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg></i><h3>Сохранение</h3><p>Прогресс сохраняется сам. Закрыл игру и вернулся — продолжаешь с того же места.</p></div>
+  </div>
+</div></section>
+
+<section id="shots" class="alt"><div class="w">
+  <h2>Скриншоты</h2>
+  <p class="sub">Сняты в самой игре, без обработки.</p>
+  <div class="gal" id="gal">
+    <figure><img src="docs/play.jpg" alt="" loading="lazy"><figcaption>Игра на телефоне: задание, подсказка и управление</figcaption></figure>
+    <figure><img src="docs/beaver.jpg" alt="" loading="lazy"><figcaption>Бобёр крупным планом</figcaption></figure>
+    <figure><img src="docs/river.jpg" alt="" loading="lazy"><figcaption>Камыши, кувшинки и утки на реке</figcaption></figure>
+    <figure><img src="docs/menu.jpg" alt="" loading="lazy"><figcaption>Главное меню</figcaption></figure>
+  </div>
+  <div class="galnav"><button id="prev" aria-label="Назад">&#8592;</button><button id="next" aria-label="Вперёд">&#8594;</button></div>
+</div></section>
+
+<section><div class="w">
+  <h2>Кто живёт в лесу</h2>
+  <p class="sub">При первой встрече с каждым зверем появляется надпись «Новый знакомый».</p>
+  <div class="zoo">
+    <div><b>Олени</b><span>пасутся стадами</span></div>
+    <div><b>Лоси</b><span>заходят в реку</span></div>
+    <div><b>Зайцы</b><span>удирают скачками</span></div>
+    <div><b>Лисы</b><span>подпускают ближе всех</span></div>
+    <div><b>Белки</b><span>взбегают на деревья</span></div>
+    <div><b>Утки</b><span>ныряют за водорослями</span></div>
+    <div class="bad"><b>Волки</b><span>боятся воды и хвоста</span></div>
+    <div class="bad"><b>Медведи</b><span>встают на дыбы</span></div>
+  </div>
+</div></section>
+
+<section id="install" class="alt"><div class="w">
+  <h2>Как установить</h2>
+  <p class="sub">Игры нет в Google Play, поэтому телефон один раз спросит разрешение на установку.</p>
+  <div class="steps">
+    <div><h3>Скачай файл</h3><p>Открой эту страницу на телефоне и нажми «Скачать для Android». Файл Beaver.apk скачается с GitHub.</p></div>
+    <div><h3>Открой Beaver.apk</h3><p>Нажми на скачанный файл в уведомлении или в папке «Загрузки».</p></div>
+    <div><h3>Разреши установку</h3><p>Если телефон попросит, включи «Разрешить из этого источника» для браузера.</p></div>
+    <div><h3>Играй</h3><p>Нажми «Установить», затем «Открыть». Поверни телефон горизонтально.</p></div>
+  </div>
+  <p class="note">Не скачивается? Открой <a href="https://github.com/a1x10/beaver-game/releases" target="_blank" rel="noopener">страницу релизов на GitHub</a>.</p>
+  <p class="note">Google Play Защита может предупредить, что приложение неизвестно. Это потому, что игра не из магазина. Нажми «Всё равно установить».</p>
+</div></section>
+
+<section><div class="w">
+  <div class="dl">
+    <img src="docs/icon.png" alt="">
+    <div><h3>Бобёр: Лесная стройка</h3><p>Версия 1.0 · 4,3 МБ · Android 7.0 и новее · без рекламы и без интернета</p></div>
+    <a class="btn" href="https://github.com/a1x10/beaver-game/releases/latest/download/Beaver.apk" target="_blank" rel="noopener">Скачать APK</a>
+  </div>
+  <div style="height:40px"></div>
+  <h2>Требования</h2>
+  <dl class="req">
+    <dt>Система</dt><dd>Android 7.0 и новее</dd>
+    <dt>Экран</dt><dd>Только горизонтально</dd>
+    <dt>Графика</dt><dd>Качество подстраивается под телефон само. Его можно выбрать в паузе.</dd>
+    <dt>Интернет</dt><dd>Не нужен</dd>
+    <dt>Разрешения</dt><dd>Никаких личных данных, только запуск игры</dd>
+  </dl>
+</div></section>
+
+<footer><div class="w">
+  <span>Бобёр: Лесная стройка · 2026</span>
+  <span><a href="https://github.com/a1x10/beaver-game" target="_blank" rel="noopener">Исходный код на GitHub</a> · Текстуры: Poly Haven (CC0)</span>
+</div></footer>
+
+<script>
+{
+const g=document.getElementById('gal');
+const go=d=>{const f=g.querySelector('figure');g.scrollBy({left:d*(f.offsetWidth+16),behavior:'smooth'})};
+document.getElementById('prev').onclick=()=>go(-1);
+document.getElementById('next').onclick=()=>go(1);
+g.tabIndex=0;g.addEventListener('keydown',e=>{if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
+}
+</script>
+</body>
+</html>
